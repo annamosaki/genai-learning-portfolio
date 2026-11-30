@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261127,
-  "date": "2026-11-27",
+  "number": 20261130,
+  "date": "2026-11-30",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-11-27",
+  "title": "Reading desk \u2014 2026-11-30",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -94,33 +94,10 @@
           }
         },
         {
-          "text": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics \u2014 Simulating clinical time series necessitates temporal realism, calibration that preserves model integrity, and privacy transparency. We present a train-only, constrained language-model pipeline that factorizes generation\u2026",
-          "citations": [
-            {
-              "id": "3",
-              "url": "https://arxiv.org/abs/2611.34258",
-              "title": "Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics"
-            }
-          ],
-          "meta": {
-            "score": 3.661,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "financial-nlp",
-              "green-finance"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-11-25",
-            "authors": "Yaser Kord, Moritz Hess"
-          }
-        },
-        {
           "text": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting \u2014 GARCH-LSTM hybrid models have become increasingly popular in the volatility forecasting literature. To date, these models have almost exclusively focused on point estimation and accuracy measures such as RMSE and MAPE, w\u2026",
           "citations": [
             {
-              "id": "4",
+              "id": "3",
               "url": "https://arxiv.org/abs/2611.13212",
               "title": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting"
             }
@@ -142,7 +119,7 @@
           "text": "Chronos-2: A foundation model for multivariate time series forecasting \u2014 Accurate forecasting with uncertainty quantification is critical in a variety of scientific applications ranging from epidemiology and economics to energy systems and earth sciences. Yet most forecasting models still nee\u2026",
           "citations": [
             {
-              "id": "5",
+              "id": "4",
               "url": "https://arxiv.org/abs/2610.41956",
               "title": "Chronos-2: A foundation model for multivariate time series forecasting"
             }
@@ -164,7 +141,7 @@
           "text": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting \u2014 Generative models have become the standard approach in language and vision. These models are typically pretrained first and then fine-tuned. Recent work demonstrates how to pretrain an autoregressive generative model on\u2026",
           "citations": [
             {
-              "id": "6",
+              "id": "5",
               "url": "https://arxiv.org/abs/2611.14117",
               "title": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting"
             }
@@ -180,6 +157,28 @@
             "source": "arxiv",
             "date": "2026-11-10",
             "authors": "Fedor Shabashev"
+          }
+        },
+        {
+          "text": "EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters \u2014 Deep learning has substantially advanced time series (TS) forecasting, yet many state-of-the-art deep TS models do not naturally quantify predictive uncertainty. Existing probabilistic forecasting approaches typically ad\u2026",
+          "citations": [
+            {
+              "id": "6",
+              "url": "https://arxiv.org/abs/2611.35695",
+              "title": "EngressionTS: Turning Deep Time Series Models into Probabilistic Forecasters"
+            }
+          ],
+          "meta": {
+            "score": 3.237,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-11-26",
+            "authors": "Anusha Tomar, Rajdeep Pathak, Tanujit Chakraborty"
           }
         }
       ]
@@ -280,32 +279,10 @@
           }
         },
         {
-          "text": "Are Value and Momentum Still Everywhere? \u2014 Asness, Moskowitz, and Pedersen\u2019s \u201cValue and Momentum Everywhere\u201d provided evidence that value and momentum earned positive average returns across individual stocks, equity indexes, bonds, currencies, and commodities. Th\u2026",
-          "citations": [
-            {
-              "id": "f2",
-              "url": "https://alphaarchitect.com/value-momentum-everywhere/",
-              "title": "Are Value and Momentum Still Everywhere?"
-            }
-          ],
-          "meta": {
-            "score": 3.05,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "llm-agents"
-            ],
-            "kind": "fund_research",
-            "source": "alpha-architect",
-            "date": "Fri, 06 No",
-            "authors": null
-          }
-        },
-        {
           "text": "Is Managed Futures Value-able? \u2014 In Return StackingTM: Strategies for Overcoming a Low Return Environment, we advocated for the addition of managed futures to traditionally allocated portfolios. We argued that managed futures\u2019 low empirical correlation\u2026",
           "citations": [
             {
-              "id": "f3",
+              "id": "f2",
               "url": "https://blog.thinknewfound.com/2023/06/is-managed-futures-value-able/",
               "title": "Is Managed Futures Value-able?"
             }
@@ -327,7 +304,7 @@
           "text": "Custom Strategy Grading with Quantpedia API \u2014 A trading strategy\u2019s value goes beyond returns\u2014it also depends on what it adds to a portfolio. Our latest case study combines Quantpedia\u2019s Strategy Grading report with a custom API workflow to compare WTMF against 44 pee\u2026",
           "citations": [
             {
-              "id": "f4",
+              "id": "f3",
               "url": "https://quantpedia.com/custom-strategy-grading-with-quantpedia-api/",
               "title": "Custom Strategy Grading with Quantpedia API"
             }
@@ -348,7 +325,7 @@
           "text": "The Capacity of Equity Anomalies \u2014 Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a t-stat above 2.0 must be a great business. But as Avramov, Bongaerts, Crego, and Kvaerner argue in their new paper, alpha tells you the return\u2026",
           "citations": [
             {
-              "id": "f5",
+              "id": "f4",
               "url": "https://quantpedia.com/the-capacity-of-equity-anomalies/",
               "title": "The Capacity of Equity Anomalies"
             }
@@ -369,7 +346,7 @@
           "text": "Is the Illiquidity Premium Really Gone? \u2014 Liquidity risk, short-sale constraints, and trading implementation are deeply connected. Any attempt to measure or harvest an illiquidity premium should account explicitly for the cost and availability of stock borrowing\u2026",
           "citations": [
             {
-              "id": "f6",
+              "id": "f5",
               "url": "https://alphaarchitect.com/illiquidity-premium/",
               "title": "Is the Illiquidity Premium Really Gone?"
             }
@@ -383,6 +360,27 @@
             "kind": "fund_research",
             "source": "alpha-architect",
             "date": "Fri, 13 No",
+            "authors": null
+          }
+        },
+        {
+          "text": "Sortino Ratio: The Risk Measure That Ignores Your Winning Months \u2014 What the Sortino ratio measures, how to calculate it in Excel and Python, and why it can rank two funds differently from the Sharpe ratio.",
+          "citations": [
+            {
+              "id": "f6",
+              "url": "https://blog.quantinsti.com/sortino-ratio/",
+              "title": "Sortino Ratio: The Risk Measure That Ignores Your Winning Months"
+            }
+          ],
+          "meta": {
+            "score": 2.53,
+            "topics": [
+              "time-series",
+              "quant-research"
+            ],
+            "kind": "fund_research",
+            "source": "quantinsti",
+            "date": "Wed, 18 No",
             "authors": null
           }
         }
@@ -483,7 +481,7 @@
       }
     },
     "items_ingested": 83,
-    "items_ranked": 64,
+    "items_ranked": 63,
     "focus_keywords": []
   }
 }
