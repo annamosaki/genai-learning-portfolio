@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261202,
-  "date": "2026-12-02",
+  "number": 20261203,
+  "date": "2026-12-03",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-12-02",
+  "title": "Reading desk \u2014 2026-12-03",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -48,126 +48,135 @@
       "heading": "Literature",
       "paragraphs": [
         {
-          "text": "Advances in Financial Machine Learning \u2014 purged CV notes \u2014 Purging and embargo when labeling financial time series to reduce leakage in walk-forward evaluation.",
+          "text": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting \u2014 Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic vola\u2026",
           "citations": [
             {
               "id": "1",
-              "url": "https://www.wiley.com/",
-              "title": "Advances in Financial Machine Learning \u2014 purged CV notes"
+              "url": "https://arxiv.org/abs/2612.03947",
+              "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting"
             }
           ],
           "meta": {
-            "score": 2.415,
+            "score": 3.486,
             "topics": [
               "time-series",
-              "quant-research"
-            ],
-            "kind": "literature",
-            "source": "local-jsonl",
-            "date": null,
-            "authors": "Lopez de Prado (method)"
-          }
-        },
-        {
-          "text": "A decoder-only foundation model for time-series forecasting \u2014 TimesFM introduces a patched decoder-only transformer pretrained for zero-shot forecasting across domains.",
-          "citations": [
-            {
-              "id": "2",
-              "url": "https://arxiv.org/abs/2310.10688",
-              "title": "A decoder-only foundation model for time-series forecasting"
-            }
-          ],
-          "meta": {
-            "score": 1.93,
-            "topics": [
-              "time-series",
-              "llm-agents"
-            ],
-            "kind": "literature",
-            "source": "local-jsonl",
-            "date": null,
-            "authors": "Das et al."
-          }
-        },
-        {
-          "text": "Chronos-2: Learning the Language of Time Series \u2014 Chronos-2 adds multivariate and covariate-informed zero-shot forecasting with flexible model sizes.",
-          "citations": [
-            {
-              "id": "3",
-              "url": "https://huggingface.co/amazon/chronos-2",
-              "title": "Chronos-2: Learning the Language of Time Series"
-            }
-          ],
-          "meta": {
-            "score": 1.322,
-            "topics": [
-              "time-series"
-            ],
-            "kind": "literature",
-            "source": "local-jsonl",
-            "date": null,
-            "authors": "Amazon Science"
-          }
-        },
-        {
-          "text": "Detecting greenwashing in corporate communications \u2014 NLP + regression measuring how ESG language shifts investor behavior \u2014 related to Anna's ENSAE greenwashing work.",
-          "citations": [
-            {
-              "id": "4",
-              "url": "https://www.ensae.fr/",
-              "title": "Detecting greenwashing in corporate communications"
-            }
-          ],
-          "meta": {
-            "score": 0.867,
-            "topics": [
-              "financial-nlp",
-              "green-finance"
-            ],
-            "kind": "literature",
-            "source": "local-jsonl",
-            "date": null,
-            "authors": "ENSAE project corpus"
-          }
-        },
-        {
-          "text": "Agent2Agent (A2A) Protocol Specification \u2014 Open protocol for opaque agents to discover, communicate, and transact across frameworks; complements MCP.",
-          "citations": [
-            {
-              "id": "5",
-              "url": "https://a2a-protocol.org/",
-              "title": "Agent2Agent (A2A) Protocol Specification"
-            }
-          ],
-          "meta": {
-            "score": 0.605,
-            "topics": [
-              "llm-agents"
-            ],
-            "kind": "literature",
-            "source": "local-jsonl",
-            "date": null,
-            "authors": "Linux Foundation A2A"
-          }
-        },
-        {
-          "text": "FinBERT: Financial Sentiment Analysis with Pre-trained Language Models \u2014 Domain-adapted BERT for financial sentiment; still a strong specialist baseline versus generalist LLMs.",
-          "citations": [
-            {
-              "id": "6",
-              "url": "https://arxiv.org/abs/1908.10063",
-              "title": "FinBERT: Financial Sentiment Analysis with Pre-trained Language Models"
-            }
-          ],
-          "meta": {
-            "score": 0.55,
-            "topics": [
+              "quant-research",
               "financial-nlp"
             ],
             "kind": "literature",
-            "source": "local-jsonl",
-            "date": null,
-            "authors": "Araci"
+            "source": "arxiv",
+            "date": "2026-12-02",
+            "authors": "Sayan Dhan, Selvaraju Natarajan"
+          }
+        },
+        {
+          "text": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting \u2014 GARCH-LSTM hybrid models have become increasingly popular in the volatility forecasting literature. To date, these models have almost exclusively focused on point estimation and accuracy measures such as RMSE and MAPE, w\u2026",
+          "citations": [
+            {
+              "id": "2",
+              "url": "https://arxiv.org/abs/2611.13212",
+              "title": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting"
+            }
+          ],
+          "meta": {
+            "score": 3.48,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "llm-agents"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-11-09",
+            "authors": "Kyle Parrella, Kejin Wu"
+          }
+        },
+        {
+          "text": "Chronos-2: A foundation model for multivariate time series forecasting \u2014 Accurate forecasting with uncertainty quantification is critical in a variety of scientific applications ranging from epidemiology and economics to energy systems and earth sciences. Yet most forecasting models still nee\u2026",
+          "citations": [
+            {
+              "id": "3",
+              "url": "https://arxiv.org/abs/2610.41956",
+              "title": "Chronos-2: A foundation model for multivariate time series forecasting"
+            }
+          ],
+          "meta": {
+            "score": 3.418,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "llm-agents"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-10-30",
+            "authors": "Abdul Fatir Ansari, Oleksandr Shchur, Jaris K\u00fcken, Andreas Auer, Boran Han, Pedro Mercado, Syama Sundar Rangapuram, Huibin Shen, Lorenzo Stella, Xiyuan Zhang, Mononito Goswami, Shubham Kapoor, Danielle C. Maddix, Pablo Guerron, Florian Saupe, Markus Reichstein, Tony Hu, Junming Yin, Nick Erickson, Prateek Mutalik Desai, Hao Wang, Huzefa Rangwala, George Karypis, Yuyang Wang, Michael Bohlke-Schneider"
+          }
+        },
+        {
+          "text": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting \u2014 Generative models have become the standard approach in language and vision. These models are typically pretrained first and then fine-tuned. Recent work demonstrates how to pretrain an autoregressive generative model on\u2026",
+          "citations": [
+            {
+              "id": "4",
+              "url": "https://arxiv.org/abs/2611.14117",
+              "title": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting"
+            }
+          ],
+          "meta": {
+            "score": 3.361,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-11-10",
+            "authors": "Fedor Shabashev"
+          }
+        },
+        {
+          "text": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models \u2014 Operational systems use time-series foundation models (TSFMs) to plan staffing, compute, and energy, yet forecasts with similar accuracy can induce decisions with very different costs. We introduce DARL (Decision-Aligned\u2026",
+          "citations": [
+            {
+              "id": "5",
+              "url": "https://arxiv.org/abs/2612.03928",
+              "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models"
+            }
+          ],
+          "meta": {
+            "score": 3.356,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "llm-agents"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-02",
+            "authors": "Yifan Bao, Jun Hao Liew, Yihao Ang, Anthony K. H. Tung, Xu Liu, Taha Aksu, Hanshu Yan, Doyen Sahoo, Silvio Savarese, Junnan Li"
+          }
+        },
+        {
+          "text": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning \u2014 Deep learning has substantially advanced time series forecasting (TSF), yet the properties that support generalization beyond the observed training windows remain insufficiently characterized. We revisit TSF from a logic\u2026",
+          "citations": [
+            {
+              "id": "6",
+              "url": "https://arxiv.org/abs/2612.01977",
+              "title": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning"
+            }
+          ],
+          "meta": {
+            "score": 3.299,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-01",
+            "authors": "Jianqi Zhang, Xingyu Zhang, Zeen Song, Fanjiang Xu, Wenwen Qiang"
           }
         }
       ]
@@ -406,12 +415,9 @@
         "count": 0
       },
       "arxiv": {
-        "ok": false,
-        "count": 0,
-        "errors": [
-          "all:\"time series\" AND (cat:q-fin.ST OR cat:q-fin.CP OR cat:c: Client error '403 Forbidden' for url 'https://export.arxiv.org/api/query?search_query=all%3A%22time+series%22+AND+%28cat%3Aq-fin.ST+OR+cat%3Aq-fin.CP+OR+cat%3Acs.LG%29&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-          "all:\"volatility forecasting\" OR all:\"realized volatility\" OR: Client error '403 Forbidden' for url 'https://export.arxiv.org/api/query?search_query=all%3A%22volatility+forecasting%22+OR+all%3A%22realized+volatility%22+OR+ti%3ATimesFM+OR+ti%3AChronos&start=0&max_results=10&sortBy=submittedDate&sortOrder=descending'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-        ],
+        "ok": true,
+        "count": 20,
+        "errors": [],
         "source": "arxiv"
       },
       "rss": {
@@ -472,8 +478,8 @@
         "count": 0
       }
     },
-    "items_ingested": 63,
-    "items_ranked": 44,
+    "items_ingested": 83,
+    "items_ranked": 62,
     "focus_keywords": []
   }
 }
