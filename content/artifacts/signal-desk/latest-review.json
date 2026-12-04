@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261203,
-  "date": "2026-12-03",
+  "number": 20261204,
+  "date": "2026-12-04",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-12-03",
+  "title": "Reading desk \u2014 2026-12-04",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -48,10 +48,33 @@
       "heading": "Literature",
       "paragraphs": [
         {
-          "text": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting \u2014 Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic vola\u2026",
+          "text": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors \u2014 Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and mod\u2026",
           "citations": [
             {
               "id": "1",
+              "url": "https://arxiv.org/abs/2612.05082",
+              "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors"
+            }
+          ],
+          "meta": {
+            "score": 3.861,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "llm-agents",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-03",
+            "authors": "Ziqi Zhu, Guanghui Wang, Zhihao Lin, Hao Huang, Bing Zhu, Ziyuan Li, Yingli Liu, Zhendong Bei, Peiyang He"
+          }
+        },
+        {
+          "text": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting \u2014 Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic vola\u2026",
+          "citations": [
+            {
+              "id": "2",
               "url": "https://arxiv.org/abs/2612.03947",
               "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting"
             }
@@ -73,7 +96,7 @@
           "text": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting \u2014 GARCH-LSTM hybrid models have become increasingly popular in the volatility forecasting literature. To date, these models have almost exclusively focused on point estimation and accuracy measures such as RMSE and MAPE, w\u2026",
           "citations": [
             {
-              "id": "2",
+              "id": "3",
               "url": "https://arxiv.org/abs/2611.13212",
               "title": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting"
             }
@@ -95,7 +118,7 @@
           "text": "Chronos-2: A foundation model for multivariate time series forecasting \u2014 Accurate forecasting with uncertainty quantification is critical in a variety of scientific applications ranging from epidemiology and economics to energy systems and earth sciences. Yet most forecasting models still nee\u2026",
           "citations": [
             {
-              "id": "3",
+              "id": "4",
               "url": "https://arxiv.org/abs/2610.41956",
               "title": "Chronos-2: A foundation model for multivariate time series forecasting"
             }
@@ -114,10 +137,32 @@
           }
         },
         {
+          "text": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting \u2014 Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein phenomenon, we develop a theory that expla\u2026",
+          "citations": [
+            {
+              "id": "5",
+              "url": "https://arxiv.org/abs/2612.05032",
+              "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting"
+            }
+          ],
+          "meta": {
+            "score": 3.418,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "llm-agents"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-03",
+            "authors": "Xueying Long, Che-Yu Wu, Angus Dempster, Daniel F. Schmidt, Christoph Bergmeir"
+          }
+        },
+        {
           "text": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting \u2014 Generative models have become the standard approach in language and vision. These models are typically pretrained first and then fine-tuned. Recent work demonstrates how to pretrain an autoregressive generative model on\u2026",
           "citations": [
             {
-              "id": "4",
+              "id": "6",
               "url": "https://arxiv.org/abs/2611.14117",
               "title": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting"
             }
@@ -133,50 +178,6 @@
             "source": "arxiv",
             "date": "2026-11-10",
             "authors": "Fedor Shabashev"
-          }
-        },
-        {
-          "text": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models \u2014 Operational systems use time-series foundation models (TSFMs) to plan staffing, compute, and energy, yet forecasts with similar accuracy can induce decisions with very different costs. We introduce DARL (Decision-Aligned\u2026",
-          "citations": [
-            {
-              "id": "5",
-              "url": "https://arxiv.org/abs/2612.03928",
-              "title": "Decision-Aligned Reinforcement Learning for Time-Series Foundation Models"
-            }
-          ],
-          "meta": {
-            "score": 3.356,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "llm-agents"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-12-02",
-            "authors": "Yifan Bao, Jun Hao Liew, Yihao Ang, Anthony K. H. Tung, Xu Liu, Taha Aksu, Hanshu Yan, Doyen Sahoo, Silvio Savarese, Junnan Li"
-          }
-        },
-        {
-          "text": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning \u2014 Deep learning has substantially advanced time series forecasting (TSF), yet the properties that support generalization beyond the observed training windows remain insufficiently characterized. We revisit TSF from a logic\u2026",
-          "citations": [
-            {
-              "id": "6",
-              "url": "https://arxiv.org/abs/2612.01977",
-              "title": "L-TSF: A Time Series Forecasting Model Designed via Logical Reasoning"
-            }
-          ],
-          "meta": {
-            "score": 3.299,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "financial-nlp"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-12-01",
-            "authors": "Jianqi Zhang, Xingyu Zhang, Zeen Song, Fanjiang Xu, Wenwen Qiang"
           }
         }
       ]
@@ -479,7 +480,7 @@
       }
     },
     "items_ingested": 83,
-    "items_ranked": 62,
+    "items_ranked": 64,
     "focus_keywords": []
   }
 }
