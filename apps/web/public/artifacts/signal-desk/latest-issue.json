@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261204,
-  "date": "2026-12-04",
+  "number": 20261207,
+  "date": "2026-12-07",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-12-04",
+  "title": "Reading desk \u2014 2026-12-07",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -48,16 +48,16 @@
       "heading": "Literature",
       "paragraphs": [
         {
-          "text": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors \u2014 Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and mod\u2026",
+          "text": "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting \u2014 Probabilistic time-series forecasting needs prediction intervals with distribution-free coverage guarantees. Split conformal prediction provides them through a frozen calibration constant that cannot adapt to forecast ho\u2026",
           "citations": [
             {
               "id": "1",
-              "url": "https://arxiv.org/abs/2612.05082",
-              "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors"
+              "url": "https://arxiv.org/abs/2612.07369",
+              "title": "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting"
             }
           ],
           "meta": {
-            "score": 3.861,
+            "score": 3.799,
             "topics": [
               "time-series",
               "quant-research",
@@ -66,8 +66,8 @@
             ],
             "kind": "literature",
             "source": "arxiv",
-            "date": "2026-12-03",
-            "authors": "Ziqi Zhu, Guanghui Wang, Zhihao Lin, Hao Huang, Bing Zhu, Ziyuan Li, Yingli Liu, Zhendong Bei, Peiyang He"
+            "date": "2026-12-04",
+            "authors": "Zhijin Wang, Senzhen Wu, Jing Cao, Ruyu Liu, Xiufeng Liu"
           }
         },
         {
@@ -115,54 +115,10 @@
           }
         },
         {
-          "text": "Chronos-2: A foundation model for multivariate time series forecasting \u2014 Accurate forecasting with uncertainty quantification is critical in a variety of scientific applications ranging from epidemiology and economics to energy systems and earth sciences. Yet most forecasting models still nee\u2026",
-          "citations": [
-            {
-              "id": "4",
-              "url": "https://arxiv.org/abs/2610.41956",
-              "title": "Chronos-2: A foundation model for multivariate time series forecasting"
-            }
-          ],
-          "meta": {
-            "score": 3.418,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "llm-agents"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-10-30",
-            "authors": "Abdul Fatir Ansari, Oleksandr Shchur, Jaris K\u00fcken, Andreas Auer, Boran Han, Pedro Mercado, Syama Sundar Rangapuram, Huibin Shen, Lorenzo Stella, Xiyuan Zhang, Mononito Goswami, Shubham Kapoor, Danielle C. Maddix, Pablo Guerron, Florian Saupe, Markus Reichstein, Tony Hu, Junming Yin, Nick Erickson, Prateek Mutalik Desai, Hao Wang, Huzefa Rangwala, George Karypis, Yuyang Wang, Michael Bohlke-Schneider"
-          }
-        },
-        {
-          "text": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting \u2014 Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein phenomenon, we develop a theory that expla\u2026",
-          "citations": [
-            {
-              "id": "5",
-              "url": "https://arxiv.org/abs/2612.05032",
-              "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting"
-            }
-          ],
-          "meta": {
-            "score": 3.418,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "llm-agents"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-12-03",
-            "authors": "Xueying Long, Che-Yu Wu, Angus Dempster, Daniel F. Schmidt, Christoph Bergmeir"
-          }
-        },
-        {
           "text": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting \u2014 Generative models have become the standard approach in language and vision. These models are typically pretrained first and then fine-tuned. Recent work demonstrates how to pretrain an autoregressive generative model on\u2026",
           "citations": [
             {
-              "id": "6",
+              "id": "4",
               "url": "https://arxiv.org/abs/2611.14117",
               "title": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting"
             }
@@ -178,6 +134,50 @@
             "source": "arxiv",
             "date": "2026-11-10",
             "authors": "Fedor Shabashev"
+          }
+        },
+        {
+          "text": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events \u2014 Time series foundation models (TSFMs) halve the per-step error of seasonal naive, measured by the weighted quantile loss (WQL), on today's leaderboards. Are their forecasts more usable? We present UseCast, a zero-shot be\u2026",
+          "citations": [
+            {
+              "id": "5",
+              "url": "https://arxiv.org/abs/2612.07139",
+              "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events"
+            }
+          ],
+          "meta": {
+            "score": 3.237,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-04",
+            "authors": "Xihao Piao, Zheng Chen, Yasuko Matsubara, Yasushi Sakurai"
+          }
+        },
+        {
+          "text": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery \u2014 Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and\u2026",
+          "citations": [
+            {
+              "id": "6",
+              "url": "https://arxiv.org/abs/2612.07372",
+              "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery"
+            }
+          ],
+          "meta": {
+            "score": 3.237,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-04",
+            "authors": "Kumar Saurabh, Debapriya Das, Rahul Kumar Singh, Shanti Swarup Nayak, Kumarjit Pathak"
           }
         }
       ]
@@ -278,10 +278,32 @@
           }
         },
         {
-          "text": "Is Managed Futures Value-able? \u2014 In Return StackingTM: Strategies for Overcoming a Low Return Environment, we advocated for the addition of managed futures to traditionally allocated portfolios. We argued that managed futures\u2019 low empirical correlation\u2026",
+          "text": "Earnings-Calendar Seasonality in SPY: Which Month of the Quarter to Own \u2014 Four times a year, corporate America opens its books, and the tape reprices in a hurry. If information arrives on a schedule, returns may keep one too. We ask whether two inputs tell a long-only investor when to hold the\u2026",
           "citations": [
             {
               "id": "f2",
+              "url": "https://quantpedia.com/earnings-calendar-seasonality-in-spy-which-month-of-the-quarter-to-own/",
+              "title": "Earnings-Calendar Seasonality in SPY: Which Month of the Quarter to Own"
+            }
+          ],
+          "meta": {
+            "score": 2.998,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "financial-nlp"
+            ],
+            "kind": "fund_research",
+            "source": "quantpedia",
+            "date": "Fri, 04 De",
+            "authors": null
+          }
+        },
+        {
+          "text": "Is Managed Futures Value-able? \u2014 In Return StackingTM: Strategies for Overcoming a Low Return Environment, we advocated for the addition of managed futures to traditionally allocated portfolios. We argued that managed futures\u2019 low empirical correlation\u2026",
+          "citations": [
+            {
+              "id": "f3",
               "url": "https://blog.thinknewfound.com/2023/06/is-managed-futures-value-able/",
               "title": "Is Managed Futures Value-able?"
             }
@@ -303,7 +325,7 @@
           "text": "Custom Strategy Grading with Quantpedia API \u2014 A trading strategy\u2019s value goes beyond returns\u2014it also depends on what it adds to a portfolio. Our latest case study combines Quantpedia\u2019s Strategy Grading report with a custom API workflow to compare WTMF against 44 pee\u2026",
           "citations": [
             {
-              "id": "f3",
+              "id": "f4",
               "url": "https://quantpedia.com/custom-strategy-grading-with-quantpedia-api/",
               "title": "Custom Strategy Grading with Quantpedia API"
             }
@@ -324,7 +346,7 @@
           "text": "The Capacity of Equity Anomalies \u2014 Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a t-stat above 2.0 must be a great business. But as Avramov, Bongaerts, Crego, and Kvaerner argue in their new paper, alpha tells you the return\u2026",
           "citations": [
             {
-              "id": "f4",
+              "id": "f5",
               "url": "https://quantpedia.com/the-capacity-of-equity-anomalies/",
               "title": "The Capacity of Equity Anomalies"
             }
@@ -342,44 +364,23 @@
           }
         },
         {
-          "text": "Is the Illiquidity Premium Really Gone? \u2014 Liquidity risk, short-sale constraints, and trading implementation are deeply connected. Any attempt to measure or harvest an illiquidity premium should account explicitly for the cost and availability of stock borrowing\u2026",
+          "text": "When Everyone Chases the Same Signal, Markets Get Worse: New Evidence on Anomaly Trading and Liquidity \u2014 Heavy anomaly exposure comes with a real cost \u2014 wider spreads, higher volatility, and greater adverse selection. For investors implementing factor and anomaly strategies, this has direct implications for expected net-of-\u2026",
           "citations": [
             {
-              "id": "f5",
-              "url": "https://alphaarchitect.com/illiquidity-premium/",
-              "title": "Is the Illiquidity Premium Really Gone?"
+              "id": "f6",
+              "url": "https://alphaarchitect.com/anomaly-trading/",
+              "title": "When Everyone Chases the Same Signal, Markets Get Worse: New Evidence on Anomaly Trading and Liquidity"
             }
           ],
           "meta": {
-            "score": 2.53,
+            "score": 2.587,
             "topics": [
               "time-series",
               "quant-research"
             ],
             "kind": "fund_research",
             "source": "alpha-architect",
-            "date": "Fri, 13 No",
-            "authors": null
-          }
-        },
-        {
-          "text": "Sortino Ratio: The Risk Measure That Ignores Your Winning Months \u2014 What the Sortino ratio measures, how to calculate it in Excel and Python, and why it can rank two funds differently from the Sharpe ratio.",
-          "citations": [
-            {
-              "id": "f6",
-              "url": "https://blog.quantinsti.com/sortino-ratio/",
-              "title": "Sortino Ratio: The Risk Measure That Ignores Your Winning Months"
-            }
-          ],
-          "meta": {
-            "score": 2.53,
-            "topics": [
-              "time-series",
-              "quant-research"
-            ],
-            "kind": "fund_research",
-            "source": "quantinsti",
-            "date": "Wed, 18 No",
+            "date": "Fri, 04 De",
             "authors": null
           }
         }
