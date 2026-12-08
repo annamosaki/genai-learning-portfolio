@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261207,
-  "date": "2026-12-07",
+  "number": 20261208,
+  "date": "2026-12-08",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-12-07",
+  "title": "Reading desk \u2014 2026-12-08",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -48,33 +48,10 @@
       "heading": "Literature",
       "paragraphs": [
         {
-          "text": "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting \u2014 Probabilistic time-series forecasting needs prediction intervals with distribution-free coverage guarantees. Split conformal prediction provides them through a frozen calibration constant that cannot adapt to forecast ho\u2026",
-          "citations": [
-            {
-              "id": "1",
-              "url": "https://arxiv.org/abs/2612.07369",
-              "title": "Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting"
-            }
-          ],
-          "meta": {
-            "score": 3.799,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "llm-agents",
-              "financial-nlp"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-12-04",
-            "authors": "Zhijin Wang, Senzhen Wu, Jing Cao, Ruyu Liu, Xiufeng Liu"
-          }
-        },
-        {
           "text": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting \u2014 Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic vola\u2026",
           "citations": [
             {
-              "id": "2",
+              "id": "1",
               "url": "https://arxiv.org/abs/2612.03947",
               "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting"
             }
@@ -96,7 +73,7 @@
           "text": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting \u2014 GARCH-LSTM hybrid models have become increasingly popular in the volatility forecasting literature. To date, these models have almost exclusively focused on point estimation and accuracy measures such as RMSE and MAPE, w\u2026",
           "citations": [
             {
-              "id": "3",
+              "id": "2",
               "url": "https://arxiv.org/abs/2611.13212",
               "title": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting"
             }
@@ -118,7 +95,7 @@
           "text": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting \u2014 Generative models have become the standard approach in language and vision. These models are typically pretrained first and then fine-tuned. Recent work demonstrates how to pretrain an autoregressive generative model on\u2026",
           "citations": [
             {
-              "id": "4",
+              "id": "3",
               "url": "https://arxiv.org/abs/2611.14117",
               "title": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting"
             }
@@ -137,47 +114,67 @@
           }
         },
         {
-          "text": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events \u2014 Time series foundation models (TSFMs) halve the per-step error of seasonal naive, measured by the weighted quantile loss (WQL), on today's leaderboards. Are their forecasts more usable? We present UseCast, a zero-shot be\u2026",
+          "text": "Stochastic Volatility Models with Long Memory: A Comprehensive Review of Theory, Inference and Applications \u2014 Stochastic volatility models play a central role in modelling time-varying volatility in financial and economic time series. This review provides a concise overview of the development of SV models, from standard formulat\u2026",
           "citations": [
             {
-              "id": "5",
-              "url": "https://arxiv.org/abs/2612.07139",
-              "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events"
+              "id": "4",
+              "url": "https://arxiv.org/abs/2612.10246",
+              "title": "Stochastic Volatility Models with Long Memory: A Comprehensive Review of Theory, Inference and Applications"
             }
           ],
           "meta": {
-            "score": 3.237,
+            "score": 3.294,
             "topics": [
               "time-series",
               "quant-research",
-              "financial-nlp"
+              "llm-agents"
             ],
             "kind": "literature",
             "source": "arxiv",
-            "date": "2026-12-04",
-            "authors": "Xihao Piao, Zheng Chen, Yasuko Matsubara, Yasushi Sakurai"
+            "date": "2026-12-07",
+            "authors": "Qiang Zheng, Shelton Peiris, Jennifer S. K. Chan, Zhenglyu Huang"
           }
         },
         {
-          "text": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery \u2014 Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and\u2026",
+          "text": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection \u2014 We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic p\u2026",
           "citations": [
             {
-              "id": "6",
-              "url": "https://arxiv.org/abs/2612.07372",
-              "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery"
+              "id": "5",
+              "url": "https://arxiv.org/abs/2611.23952",
+              "title": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection"
             }
           ],
           "meta": {
-            "score": 3.237,
+            "score": 2.732,
             "topics": [
               "time-series",
-              "quant-research",
-              "financial-nlp"
+              "quant-research"
             ],
             "kind": "literature",
             "source": "arxiv",
-            "date": "2026-12-04",
-            "authors": "Kumar Saurabh, Debapriya Das, Rahul Kumar Singh, Shanti Swarup Nayak, Kumarjit Pathak"
+            "date": "2026-11-18",
+            "authors": "Dominik Ammon, Julian Heinz"
+          }
+        },
+        {
+          "text": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting \u2014 Financial volatility forecasting remains challenging due to volatility persistence, nonstationarity, and abrupt market fluctuations. Existing structured neural stochastic differential equations (SDEs) incorporate observa\u2026",
+          "citations": [
+            {
+              "id": "6",
+              "url": "https://arxiv.org/abs/2612.05357",
+              "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting"
+            }
+          ],
+          "meta": {
+            "score": 2.732,
+            "topics": [
+              "time-series",
+              "quant-research"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-03",
+            "authors": "Sayan Dhan, Aryan Bhambu, Selvaraju Natarajan"
           }
         }
       ]
@@ -256,32 +253,10 @@
       "heading": "Fund research",
       "paragraphs": [
         {
-          "text": "Shorting Leveraged ETFs: The Role of Borrowing Costs and Rebalancing in Volatility-Decay Strategies \u2014 Leveraged ETFs provide amplified exposure to an underlying index, but their daily reset mechanism creates volatility drag, which can substantially reduce their long-term value. This raises the possibility of exploiting t\u2026",
-          "citations": [
-            {
-              "id": "f1",
-              "url": "https://quantpedia.com/shorting-leveraged-etfs-the-role-of-borrowing-costs-and-rebalancing-in-volatility-decay-strategies/",
-              "title": "Shorting Leveraged ETFs: The Role of Borrowing Costs and Rebalancing in Volatility-Decay Strategies"
-            }
-          ],
-          "meta": {
-            "score": 3.107,
-            "topics": [
-              "time-series",
-              "quant-research",
-              "llm-agents"
-            ],
-            "kind": "fund_research",
-            "source": "quantpedia",
-            "date": "Fri, 23 Oc",
-            "authors": null
-          }
-        },
-        {
           "text": "Earnings-Calendar Seasonality in SPY: Which Month of the Quarter to Own \u2014 Four times a year, corporate America opens its books, and the tape reprices in a hurry. If information arrives on a schedule, returns may keep one too. We ask whether two inputs tell a long-only investor when to hold the\u2026",
           "citations": [
             {
-              "id": "f2",
+              "id": "f1",
               "url": "https://quantpedia.com/earnings-calendar-seasonality-in-spy-which-month-of-the-quarter-to-own/",
               "title": "Earnings-Calendar Seasonality in SPY: Which Month of the Quarter to Own"
             }
@@ -303,7 +278,7 @@
           "text": "Is Managed Futures Value-able? \u2014 In Return StackingTM: Strategies for Overcoming a Low Return Environment, we advocated for the addition of managed futures to traditionally allocated portfolios. We argued that managed futures\u2019 low empirical correlation\u2026",
           "citations": [
             {
-              "id": "f3",
+              "id": "f2",
               "url": "https://blog.thinknewfound.com/2023/06/is-managed-futures-value-able/",
               "title": "Is Managed Futures Value-able?"
             }
@@ -325,7 +300,7 @@
           "text": "Custom Strategy Grading with Quantpedia API \u2014 A trading strategy\u2019s value goes beyond returns\u2014it also depends on what it adds to a portfolio. Our latest case study combines Quantpedia\u2019s Strategy Grading report with a custom API workflow to compare WTMF against 44 pee\u2026",
           "citations": [
             {
-              "id": "f4",
+              "id": "f3",
               "url": "https://quantpedia.com/custom-strategy-grading-with-quantpedia-api/",
               "title": "Custom Strategy Grading with Quantpedia API"
             }
@@ -339,6 +314,27 @@
             "kind": "fund_research",
             "source": "quantpedia",
             "date": "Tue, 27 Oc",
+            "authors": null
+          }
+        },
+        {
+          "text": "Don\u2019t Mix What Should Be Separated: Why Combining Value and Momentum Signals Destroys Alpha \u2014 In Factor Investing, combining the Value Factor and Momentum Factor is a familiar way to diversify, since their returns are often negatively correlated. Carlos Morales' paper asks a more practical question: does the way\u2026",
+          "citations": [
+            {
+              "id": "f4",
+              "url": "https://quantpedia.com/dont-mix-what-should-be-separated-why-combining-value-and-momentum-signals-destroys-alpha/",
+              "title": "Don\u2019t Mix What Should Be Separated: Why Combining Value and Momentum Signals Destroys Alpha"
+            }
+          ],
+          "meta": {
+            "score": 2.587,
+            "topics": [
+              "time-series",
+              "quant-research"
+            ],
+            "kind": "fund_research",
+            "source": "quantpedia",
+            "date": "Tue, 08 De",
             "authors": null
           }
         },
