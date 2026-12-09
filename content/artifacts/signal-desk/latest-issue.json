@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261208,
-  "date": "2026-12-08",
+  "number": 20261209,
+  "date": "2026-12-09",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-12-08",
+  "title": "Reading desk \u2014 2026-12-09",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -136,10 +136,32 @@
           }
         },
         {
-          "text": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection \u2014 We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic p\u2026",
+          "text": "Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection \u2014 Multivariate time series are central to cloud monitoring and industrial telemetry, where anomalies signal service degradation or equipment faults while target-domain labels remain scarce at deployment. Label-free statist\u2026",
           "citations": [
             {
               "id": "5",
+              "url": "https://arxiv.org/abs/2612.12423",
+              "title": "Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection"
+            }
+          ],
+          "meta": {
+            "score": 3.175,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-08",
+            "authors": "Yichun Wang, Minghua Ma, Hang Dong, Qingwei Lin, Yingnong Dang, Dongmei Zhang, Saravan Rajmohan, Kaibo Wang, Qi Zhang"
+          }
+        },
+        {
+          "text": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection \u2014 We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic p\u2026",
+          "citations": [
+            {
+              "id": "6",
               "url": "https://arxiv.org/abs/2611.23952",
               "title": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection"
             }
@@ -154,27 +176,6 @@
             "source": "arxiv",
             "date": "2026-11-18",
             "authors": "Dominik Ammon, Julian Heinz"
-          }
-        },
-        {
-          "text": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting \u2014 Financial volatility forecasting remains challenging due to volatility persistence, nonstationarity, and abrupt market fluctuations. Existing structured neural stochastic differential equations (SDEs) incorporate observa\u2026",
-          "citations": [
-            {
-              "id": "6",
-              "url": "https://arxiv.org/abs/2612.05357",
-              "title": "Mean-Reverting Neural Controlled Stochastic Differential Equations for Financial Volatility Forecasting"
-            }
-          ],
-          "meta": {
-            "score": 2.732,
-            "topics": [
-              "time-series",
-              "quant-research"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-12-03",
-            "authors": "Sayan Dhan, Aryan Bhambu, Selvaraju Natarajan"
           }
         }
       ]
