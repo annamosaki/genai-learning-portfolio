@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261210,
-  "date": "2026-12-10",
+  "number": 20261211,
+  "date": "2026-12-11",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-12-10",
+  "title": "Reading desk \u2014 2026-12-11",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -48,10 +48,33 @@
       "heading": "Literature",
       "paragraphs": [
         {
-          "text": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting \u2014 Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic vola\u2026",
+          "text": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting \u2014 Time-series forecasting requires reliable uncertainty estimates for risk-aware decision making. Although conformal prediction provides model-agnostic prediction intervals with finite-sample, distribution-free coverage gu\u2026",
           "citations": [
             {
               "id": "1",
+              "url": "https://arxiv.org/abs/2612.15806",
+              "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting"
+            }
+          ],
+          "meta": {
+            "score": 3.861,
+            "topics": [
+              "time-series",
+              "quant-research",
+              "llm-agents",
+              "financial-nlp"
+            ],
+            "kind": "literature",
+            "source": "arxiv",
+            "date": "2026-12-09",
+            "authors": "Gilad Aviv, Yoli Shavit, Jacob Goldberger"
+          }
+        },
+        {
+          "text": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting \u2014 Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic vola\u2026",
+          "citations": [
+            {
+              "id": "2",
               "url": "https://arxiv.org/abs/2612.03947",
               "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting"
             }
@@ -73,7 +96,7 @@
           "text": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting \u2014 GARCH-LSTM hybrid models have become increasingly popular in the volatility forecasting literature. To date, these models have almost exclusively focused on point estimation and accuracy measures such as RMSE and MAPE, w\u2026",
           "citations": [
             {
-              "id": "2",
+              "id": "3",
               "url": "https://arxiv.org/abs/2611.13212",
               "title": "Prediction Inference for Hybrid Models on Realized Volatility Forecasting"
             }
@@ -95,7 +118,7 @@
           "text": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting \u2014 Generative models have become the standard approach in language and vision. These models are typically pretrained first and then fine-tuned. Recent work demonstrates how to pretrain an autoregressive generative model on\u2026",
           "citations": [
             {
-              "id": "3",
+              "id": "4",
               "url": "https://arxiv.org/abs/2611.14117",
               "title": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting"
             }
@@ -117,7 +140,7 @@
           "text": "Stochastic Volatility Models with Long Memory: A Comprehensive Review of Theory, Inference and Applications \u2014 Stochastic volatility models play a central role in modelling time-varying volatility in financial and economic time series. This review provides a concise overview of the development of SV models, from standard formulat\u2026",
           "citations": [
             {
-              "id": "4",
+              "id": "5",
               "url": "https://arxiv.org/abs/2612.10246",
               "title": "Stochastic Volatility Models with Long Memory: A Comprehensive Review of Theory, Inference and Applications"
             }
@@ -136,46 +159,25 @@
           }
         },
         {
-          "text": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions \u2014 Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in t\u2026",
+          "text": "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups \u2014 This paper develops a matrix factor model with latent group structure for high-dimensional matrix-valued time series. Rows and columns may belong to unknown groups, where factor loadings are common within each group. The\u2026",
           "citations": [
             {
-              "id": "5",
-              "url": "https://arxiv.org/abs/2612.14486",
-              "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions"
+              "id": "6",
+              "url": "https://arxiv.org/abs/2612.15700",
+              "title": "Estimation and Inference for Matrix Factor Models with Unknown Loading Groups"
             }
           ],
           "meta": {
-            "score": 3.067,
+            "score": 3.232,
             "topics": [
               "time-series",
               "quant-research",
-              "green-finance"
+              "llm-agents"
             ],
             "kind": "literature",
             "source": "arxiv",
             "date": "2026-12-09",
-            "authors": "Abhijit Gupta"
-          }
-        },
-        {
-          "text": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection \u2014 We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic p\u2026",
-          "citations": [
-            {
-              "id": "6",
-              "url": "https://arxiv.org/abs/2611.23952",
-              "title": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection"
-            }
-          ],
-          "meta": {
-            "score": 2.732,
-            "topics": [
-              "time-series",
-              "quant-research"
-            ],
-            "kind": "literature",
-            "source": "arxiv",
-            "date": "2026-11-18",
-            "authors": "Dominik Ammon, Julian Heinz"
+            "authors": "Bin Chen, Yuefeng Han, Tiantian Ji, Ke Xu"
           }
         }
       ]
