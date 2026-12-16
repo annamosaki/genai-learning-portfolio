@@ -158,24 +158,25 @@
           }
         },
         {
-          "text": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection \u2014 We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic p\u2026",
+          "text": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation \u2014 High-fidelity multivariate time-series generation requires preserving not only per-channel marginals and temporal dynamics, but also cross-channel dependencies and latent factor structure. We propose IG-FM (Imputation-Gu\u2026",
           "citations": [
             {
               "id": "6",
-              "url": "https://arxiv.org/abs/2611.23952",
-              "title": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection"
+              "url": "https://arxiv.org/abs/2612.23917",
+              "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation"
             }
           ],
           "meta": {
-            "score": 2.732,
+            "score": 3.232,
             "topics": [
               "time-series",
-              "quant-research"
+              "quant-research",
+              "llm-agents"
             ],
             "kind": "literature",
             "source": "arxiv",
-            "date": "2026-11-18",
-            "authors": "Dominik Ammon, Julian Heinz"
+            "date": "2026-12-15",
+            "authors": "Ling Cheng, Kexin Wei, Viktor Schlegel, Qian Shao, Anna Bird, Wei Wei, Nick Oliver, Anil Anthony Bharath"
           }
         }
       ]
@@ -298,10 +299,31 @@
           }
         },
         {
-          "text": "Don\u2019t Mix What Should Be Separated: Why Combining Value and Momentum Signals Destroys Alpha \u2014 In Factor Investing, combining the Value Factor and Momentum Factor is a familiar way to diversify, since their returns are often negatively correlated. Carlos Morales' paper asks a more practical question: does the way\u2026",
+          "text": "Timing Volatility with RSI \u2013 A Potential Crisis Hedge for Equities \u2014 This study investigates whether RSI-based signals on mid-term volatility can improve the performance of a traditional equity portfolio. Using VIXM as a volatility proxy, we test different RSI thresholds and lookback peri\u2026",
           "citations": [
             {
               "id": "f3",
+              "url": "https://quantpedia.com/timing-volatility-with-rsi-a-potential-crisis-hedge-for-equities/",
+              "title": "Timing Volatility with RSI \u2013 A Potential Crisis Hedge for Equities"
+            }
+          ],
+          "meta": {
+            "score": 2.645,
+            "topics": [
+              "time-series",
+              "quant-research"
+            ],
+            "kind": "fund_research",
+            "source": "quantpedia",
+            "date": "Wed, 16 De",
+            "authors": null
+          }
+        },
+        {
+          "text": "Don\u2019t Mix What Should Be Separated: Why Combining Value and Momentum Signals Destroys Alpha \u2014 In Factor Investing, combining the Value Factor and Momentum Factor is a familiar way to diversify, since their returns are often negatively correlated. Carlos Morales' paper asks a more practical question: does the way\u2026",
+          "citations": [
+            {
+              "id": "f4",
               "url": "https://quantpedia.com/dont-mix-what-should-be-separated-why-combining-value-and-momentum-signals-destroys-alpha/",
               "title": "Don\u2019t Mix What Should Be Separated: Why Combining Value and Momentum Signals Destroys Alpha"
             }
@@ -322,7 +344,7 @@
           "text": "The Capacity of Equity Anomalies \u2014 Every practitioner knows the pitch: a strategy with a Sharpe ratio of 1 and a t-stat above 2.0 must be a great business. But as Avramov, Bongaerts, Crego, and Kvaerner argue in their new paper, alpha tells you the return\u2026",
           "citations": [
             {
-              "id": "f4",
+              "id": "f5",
               "url": "https://quantpedia.com/the-capacity-of-equity-anomalies/",
               "title": "The Capacity of Equity Anomalies"
             }
@@ -343,7 +365,7 @@
           "text": "When Everyone Chases the Same Signal, Markets Get Worse: New Evidence on Anomaly Trading and Liquidity \u2014 Heavy anomaly exposure comes with a real cost \u2014 wider spreads, higher volatility, and greater adverse selection. For investors implementing factor and anomaly strategies, this has direct implications for expected net-of-\u2026",
           "citations": [
             {
-              "id": "f5",
+              "id": "f6",
               "url": "https://alphaarchitect.com/anomaly-trading/",
               "title": "When Everyone Chases the Same Signal, Markets Get Worse: New Evidence on Anomaly Trading and Liquidity"
             }
@@ -357,27 +379,6 @@
             "kind": "fund_research",
             "source": "alpha-architect",
             "date": "Fri, 04 De",
-            "authors": null
-          }
-        },
-        {
-          "text": "Building a Guardrailed LLM Trading Risk-Manager Agent for AAPL \u2014 Build a guardrail LLM trading risk manager for AAPL with DeepSeek. Includes Python code, walk-forward optimization, and techniques to modulate daily exposure.",
-          "citations": [
-            {
-              "id": "f6",
-              "url": "https://blog.quantinsti.com/ai-aapl-trading-risk-manager-deepseek-python/",
-              "title": "Building a Guardrailed LLM Trading Risk-Manager Agent for AAPL"
-            }
-          ],
-          "meta": {
-            "score": 2.53,
-            "topics": [
-              "time-series",
-              "quant-research"
-            ],
-            "kind": "fund_research",
-            "source": "quantinsti",
-            "date": "Wed, 01 Ju",
             "authors": null
           }
         }
