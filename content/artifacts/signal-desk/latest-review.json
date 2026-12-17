@@ -1,10 +1,10 @@
 {
   "kind": "personal-review",
   "delivery": "local-only",
-  "number": 20261216,
-  "date": "2026-12-16",
+  "number": 20261217,
+  "date": "2026-12-17",
   "mode": "live",
-  "title": "Reading desk \u2014 2026-12-16",
+  "title": "Reading desk \u2014 2026-12-17",
   "lede": "Time series applied to finance and what quant / fund research desks are",
   "focus_query": null,
   "focus_keywords": [],
@@ -136,47 +136,45 @@
           }
         },
         {
-          "text": "Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection \u2014 Forecasting-based methods for multivariate time-series anomaly detection commonly use prediction errors as anomaly evidence, relying on anomalous segments to produce large prediction errors. However, when the overall adj\u2026",
+          "text": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans \u2014 Continuous-time state-space models such as TickSSM v2 learn compact representations from raw asynchronous trade streams with O(1) per-tick inference, but still need a separate downstream probe for each horizon. TickSSM 3\u2026",
           "citations": [
             {
               "id": "5",
-              "url": "https://arxiv.org/abs/2612.21861",
-              "title": "Dual-Coordinate Temporal Evidence Calibration for Multivariate Time-Series Anomaly Detection"
+              "url": "https://arxiv.org/abs/2612.26164",
+              "title": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans"
             }
           ],
           "meta": {
-            "score": 3.237,
+            "score": 2.794,
             "topics": [
               "time-series",
-              "quant-research",
-              "financial-nlp"
+              "quant-research"
             ],
             "kind": "literature",
             "source": "arxiv",
-            "date": "2026-12-14",
-            "authors": "Keyu Shen, Ying Fu, Ziliang Wang, Junbo Zhang, Tianrui Li"
+            "date": "2026-12-16",
+            "authors": "Anubhav Pandey"
           }
         },
         {
-          "text": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation \u2014 High-fidelity multivariate time-series generation requires preserving not only per-channel marginals and temporal dynamics, but also cross-channel dependencies and latent factor structure. We propose IG-FM (Imputation-Gu\u2026",
+          "text": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection \u2014 We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic p\u2026",
           "citations": [
             {
               "id": "6",
-              "url": "https://arxiv.org/abs/2612.23917",
-              "title": "IG-FM: Imputation-Guided Flow Matching for Multivariate Time-Series Generation"
+              "url": "https://arxiv.org/abs/2611.23952",
+              "title": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection"
             }
           ],
           "meta": {
-            "score": 3.232,
+            "score": 2.732,
             "topics": [
               "time-series",
-              "quant-research",
-              "llm-agents"
+              "quant-research"
             ],
             "kind": "literature",
             "source": "arxiv",
-            "date": "2026-12-15",
-            "authors": "Ling Cheng, Kexin Wei, Viktor Schlegel, Qian Shao, Anna Bird, Wei Wei, Nick Oliver, Anil Anthony Bharath"
+            "date": "2026-11-18",
+            "authors": "Dominik Ammon, Julian Heinz"
           }
         }
       ]
